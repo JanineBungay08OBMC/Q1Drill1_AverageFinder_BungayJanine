@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<style>
+    body {
+        font-family: 'Times New Roman', Times, serif;
+        background-size: cover;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+
+    .container {
+        max-width: 350px;
+        width: 100%;
+        background-color: skyblue;
+        padding: 15px;
+        border-radius: 6px;
+        text-align: center;
+        color: #004080;
+        border: 2px solid #003366;
+        opacity: 0.95;
+    }
+
+    h1 {
+        margin-bottom: 12px;
+        font-size: 20px;
+        color: #003366;
+    }
+
+    input {
+        width: 90%;
+        padding: 6px;
+        margin-bottom: 8px;
+        border: 1px solid #999;
+        border-radius: 4px;
+        color: #002b5c;
+    }
+
+    button {
+        width: 95%;
+        padding: 8px;
+        border: none;
+        background-color: #0073aa;
+        color: #fff;
+        border-radius: 4px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background-color: #005f88;
+    }
+
+    #result {
+        margin-top: 10px;
+        font-weight: bold;
+        color: #002147;
+        white-space: pre-line; 
+    }
+
+    .passed {
+        color: green;
+    }
+
+    .failed {
+        color: red;
+    }
+</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AVERAGE FINDER</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+</head>
+<body>
+ <div class="container">
+      <h1>AVERAGE FINDER</h1>
+      <input type="number" id="score1" placeholder="Enter Score 1 (0–100)" min="0" max="100">  
+      <input type="number" id="score2" placeholder="Enter Score 2 (0–100)" min="0" max="100">  
+
+      <button py-click="computeAverage">Compute</button>
+      <p id="result"></p>
+    </div>
+
+    <script type="py" src="main.py"></script>
+</body>
+</html>
+
